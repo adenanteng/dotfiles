@@ -27,6 +27,18 @@ This repository preserves the configuration used on my laptop. The visual effect
 
 This is a personal desktop profile, not a distribution or an automatic machine provisioning tool. Review the monitor layout and idle behavior before installing it elsewhere.
 
+## See it in action
+
+<p align="center">
+  <img src="assets/desktop.webp" alt="The desktop: PyCharm, Antigravity, and kitty as glass windows with the Noctalia bar and dock over an animated wallpaper" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/desktop-demo.webp" alt="Glass windows moving over a live video wallpaper on Hyprland" width="100%">
+</p>
+
+<p align="center"><sub>Hyprland 0.57.2, Noctalia, <a href="https://github.com/adenanteng/hyprglass-liquid">hyprglass-liquid</a>, live video wallpaper. App backgrounds: <a href="https://github.com/adenanteng/jetbrains-liquid">jetbrains-liquid</a>, <a href="https://github.com/adenanteng/antigravity-liquid">antigravity-liquid</a>, and kitty. <a href="assets/desktop-demo.mp4">Full-quality MP4</a>.</sub></p>
+
 ## Companion projects
 
 | Repository | Responsibility |
